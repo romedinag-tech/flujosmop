@@ -1,25 +1,28 @@
 {
- "version": 15,
+ "version": 16,
  "fecha": "2026-12-13",
  "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "Varias regiones a la vez y mapa a todo el ancho. Flujo por tipo de vehiculo (livianos, buses, camiones) en particulas, cintas, 3D y en los graficos. Interportuaria y Puente Industrial con flujo en el mapa. Evolucion limitada al area elegida, con indice anual, estacionalidad y los peajes y concesiones que mas cambian. Planillas oficiales de Vialidad y peajes fiscales hasta octubre de 2026. Flechas y cintas de ramales corregidas.",
+ "cambio": "Rumbo de los ramales revisado contra el plano de la ficha de Vialidad de cada cruce. Conteos de un dia del estudio del Tren Temuco-Pucon: 77 cruces con su flujo por ramal, sentido, hora y tipo de vehiculo.",
  "medido": {
-  "ramal_ano_nuevos": 25,
-  "ramal_ano_corregidos": 83,
-  "flechas_que_cambian_de_rumbo": [
-   440,
+  "planos_leidos": 1638,
+  "flechas_que_giran": [
+   359,
    2974
   ],
-  "flechas_contra_su_destino_v14_v15": [
-   326,
-   233
+  "estaciones_con_giro": 209,
+  "ramales_sin_confirmar": 189,
+  "valores_anuales_distintos_de_v15": 0,
+  "muestra_al_azar_correctos": [
+   23,
+   24
   ],
-  "puntos_concesion": 291,
+  "conteos_tren_puntos": 77,
+  "conteos_tren_ramales": 257,
   "errores_consola": 0
  },
  "sha256_index_html": {
-  "local": "f498312e6bb26f1e3163ef9716389b5422d31a40e9edf3f8b2178edbe45477ce",
-  "lf_normalizado": "37d1f7173412788566711f3cb8dcbe5b48ef49ee018e8079076d6de085209c96",
+  "local": "846b7f8a45d4298a457cfaeebf7cc755dc64e255dfb2b05c21f47d704df72f2c",
+  "lf_normalizado": "d2e94dabdbae8db9186cc674c40f584331632f1784a9286cc559576a62f328dc",
   "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
  }
 }

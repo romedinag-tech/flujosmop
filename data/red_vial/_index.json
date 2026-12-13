@@ -44,8 +44,8 @@
  {
   "cod": "6",
   "nombre": "O'Higgins",
-  "n_tramos": 1689,
-  "kb": 628
+  "n_tramos": 1690,
+  "kb": 627
  },
  {
   "cod": "7",
@@ -68,14 +68,14 @@
  {
   "cod": "9",
   "nombre": "La Araucanía",
-  "n_tramos": 1994,
+  "n_tramos": 1993,
   "kb": 861
  },
  {
   "cod": "14",
   "nombre": "Los Ríos",
-  "n_tramos": 932,
-  "kb": 430
+  "n_tramos": 930,
+  "kb": 429
  },
  {
   "cod": "10",
@@ -86,13 +86,13 @@
  {
   "cod": "11",
   "nombre": "Aysén",
-  "n_tramos": 414,
-  "kb": 260
+  "n_tramos": 415,
+  "kb": 261
  },
  {
   "cod": "12",
   "nombre": "Magallanes",
-  "n_tramos": 273,
+  "n_tramos": 272,
   "kb": 175
  }
 ]

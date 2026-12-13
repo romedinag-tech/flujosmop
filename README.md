@@ -14,18 +14,21 @@ de las plazas de peaje.
 - **Perfil horario** en las estaciones con conteo (12 o 24 horas) y vista **Evolución** entre mediciones
 - **Peajes y concesiones:** 291 puntos con 447 sentidos, cada uno en su garita o pórtico, y los peajes fiscales con su flujo diario hasta octubre de 2026
 - **Por tipo de vehículo:** livianos, buses y camiones, en el mapa y en los gráficos. Donde la fuente junta buses y camiones, se muestran como un grupo aparte
+- **Conteos de un día:** 77 cruces del corredor Temuco–Pucón (estudio de SECTRA, 2025–2026), con lo contado en 6 a 16 horas por ramal, sentido y tipo de vehículo. No son promedios diarios y no se comparan con el TMDA
 - **Una o varias regiones a la vez**, o todo Chile
 - Cuatro formas de ver el flujo (flechas, cintas, partículas y 3D); los gráficos se amplían y se descargan como imagen o datos
 
 Lo que el visor **dibuja** usa la *coordenada vigente* y el *rol vigente*: la coordenada publicada venía
 desplazada en 54 estaciones, y el azimut de cada flecha se mide contra el eje del rol que la red vigente
-tiene, tomando el leg de ese rol **más cercano** al punto. La versión publicada y lo que cambió están en
+tiene, y qué ramal va por cada camino
+se revisa contra el plano de la ficha de Vialidad; lo que el plano no confirma lo dice la ficha del punto. La versión publicada y lo que cambió están en
 [`version.json`](version.json).
 
 ## Fuentes
 
 - Puntos censales y red vial: ArcGIS REST de la Dirección de Vialidad, MOP
   (`VIALIDAD/Plan_Nacional_de_Censos`, `VIALIDAD/Red_Vial_Chile`, `VIALIDAD/Infraestructura_Vial`).
+- Conteos de un día: estudio del Tren Temuco–Pucón, SECTRA.
 - Datos públicos del Ministerio de Obras Públicas de Chile. El servicio responde sin credenciales y
   declara `Dirección de Vialidad, Ministerio de Obras Públicas` en su copyright (verificado 2026-10-02).
   Las coordenadas que el visor dibuja son de **estaciones de conteo**, no de personas.
