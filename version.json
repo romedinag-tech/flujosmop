@@ -1,49 +1,26 @@
 {
- "version": 11.1,
+ "version": 11.2,
  "fecha": "2026-12-12",
  "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "Corrige los puntos de Vespucio Oriente: cada par de porticos entrada-salida se dibuja al centro entre ambos. Antes, 6 simbolos juntaban 17 pares que compartian coordenada y mostraban la suma de sus flujos, y 6 pares sin coordenada no aparecian. Sin cambios fuera de Vespucio Oriente. Geojson sin cambio.",
+ "cambio": "Carga todas las concesiones disponibles: 22 contratos nuevos de la DGC (entre ellos Ruta Interportuaria y Autopista del Itata), actualiza los 15 puntos DGC que ya estaban y los incluye en Evolucion; agrega 8 conteos de 24 h de 2023 de la Ruta del Loa; corrige la ubicacion del Portico 4 Buenaventura. Geojson sin cambio.",
  "medido": {
   "puntos_concesion": [
-   201,
-   219
+   219,
+   335
   ],
-  "puntos_vespucio_oriente": [
-   22,
-   40
+  "con_perfil_horario": [
+   202,
+   248
   ],
-  "flujo_diario_2026_corregido": {
-   "P101-P105": [
-    15517,
-    4386
-   ],
-   "P107-P211": [
-    12443,
-    5660
-   ],
-   "P107-P210": [
-    7090,
-    2004
-   ],
-   "P104-P105": [
-    5216,
-    1379
-   ],
-   "P102-P103": [
-    4818,
-    184
-   ],
-   "P102-P108": [
-    2797,
-    1471
-   ]
-  },
-  "control_contra_el_banco": "200 de 200 valores anuales de Vespucio Oriente iguales al banco; fuera de Vespucio Oriente, 0 valores distintos a la v11",
-  "verificacion_en_navegador": "HTTP, 1500x900: 219 puntos, 40 de Vespucio Oriente, 504 marcas con area > 0 en la vista; ficha P101-P105 con 4.386; consola sin errores"
+  "plazas_de_referencia_sin_flujo": [
+   118,
+   2
+  ],
+  "control": "0 valores distintos a la v11.1 fuera de los puntos DGC, salvo la coordenada del Portico 4 Buenaventura"
  },
  "sha256_index_html": {
-  "local_crlf": "5117f2735f22572021330198483e6317a9e0d8561bd940954b639dc49e371ebe",
-  "lf_normalizado": "9b32933ef0bb7eea85418f10546c221ac5e110dbca4eecf0569e1911b4616d92",
+  "local": "cf05b7f221a2bbd0aa9ef60b9bc7f15a6c27d61ba2f9141165941a4f74ad2825",
+  "lf_normalizado": "6405463c001ee969ba1a11ab5d0e7f519444ee07307e72170d9aceb5a4098898",
   "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
  }
 }
