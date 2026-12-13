@@ -1,26 +1,28 @@
 {
- "version": 11.2,
+ "version": 12,
  "fecha": "2026-12-12",
  "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "Carga todas las concesiones disponibles: 22 contratos nuevos de la DGC (entre ellos Ruta Interportuaria y Autopista del Itata), actualiza los 15 puntos DGC que ya estaban y los incluye en Evolucion; agrega 8 conteos de 24 h de 2023 de la Ruta del Loa; corrige la ubicacion del Portico 4 Buenaventura. Geojson sin cambio.",
+ "cambio": "TMDA por arco en todo el visor: cada rama lleva sus dos sentidos y ninguna cifra suma ramas. Cada TMDA se revisa contra el conteo de su rama. Todas las estaciones con conteo tienen perfil horario por arco (56 no lo tenian). Las campanas que la fuente trae enteras en cero no entran al promedio. Las concesiones se agrupan por arco. Geojson regenerados.",
  "medido": {
+  "ramas_ano": 13418,
+  "ramas_ano_con_tmda_corregido_o_completado": 427,
+  "estaciones_con_conteo_sin_perfil_por_arco": [
+   56,
+   0
+  ],
   "puntos_concesion": [
-   219,
-   335
+   335,
+   304
   ],
-  "con_perfil_horario": [
-   202,
-   248
+  "concesiones_con_perfil_horario": [
+   248,
+   217
   ],
-  "plazas_de_referencia_sin_flujo": [
-   118,
-   2
-  ],
-  "control": "0 valores distintos a la v11.1 fuera de los puntos DGC, salvo la coordenada del Portico 4 Buenaventura"
+  "nota_concesiones": "bajan porque los pares de porticos se unen en un solo arco"
  },
  "sha256_index_html": {
-  "local": "cf05b7f221a2bbd0aa9ef60b9bc7f15a6c27d61ba2f9141165941a4f74ad2825",
-  "lf_normalizado": "6405463c001ee969ba1a11ab5d0e7f519444ee07307e72170d9aceb5a4098898",
+  "local": "0502b397be005f286ece9fa3111cda87f2eb723a72027552510f36930eb28f6d",
+  "lf_normalizado": "890fb211534d72e14470e75abdc9535fa87bc4e7720f075adc3acc93977a2f2a",
   "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
  }
 }

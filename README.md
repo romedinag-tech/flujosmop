@@ -9,10 +9,12 @@ de las plazas de peaje.
 ## Qué muestra
 
 - **Serie 2014–2025** de TMDA (Tránsito Medio Diario Anual) · 1.402 estaciones censales
-- Dos lentes: **flujo por rama (sentido)** y **flujo por estación (total)**
+- **TMDA por arco** (cada rama de la estación, ambos sentidos). Ninguna cifra suma ramas: en un cruce cada vehículo pasa por dos arcos
+- Cada TMDA está revisado contra el conteo de su propia rama: 427 ramas-año llevan el valor corregido o completado, marcado con ◆ junto al publicado
+- **Perfil horario** por arco en las 1.400 estaciones con conteo (12 o 24 horas) y vista **Evolución** entre mediciones
 - Coropleta comunal por quintiles, zonificación con tendencia por año, y **212 plazas de peaje**
 - Mapa con base, satélite, vialidad y cuerpos de agua
-- **Capa de concesiones:** 335 puntos con flujo (cobro, pares de pórticos y 8 conteos puntuales de la Ruta del Loa), 248 de ellos con perfil horario
+- **Capa de concesiones:** 304 puntos con flujo (los pórticos de un mismo lugar van en un solo arco; incluye 8 conteos puntuales de la Ruta del Loa), 217 de ellos con perfil horario
 
 Lo que el visor **dibuja** usa la *coordenada vigente* y el *rol vigente*: la coordenada publicada venía
 desplazada en 54 estaciones, y el azimut de cada flecha se mide contra el eje del rol que la red vigente
