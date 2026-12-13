@@ -1,11 +1,11 @@
 {
- "version": 16,
+ "version": 17,
  "fecha": "2026-12-13",
  "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "Rumbo de los ramales revisado contra el plano de la ficha de Vialidad de cada cruce. Conteos de un dia del estudio del Tren Temuco-Pucon: 77 cruces con su flujo por ramal, sentido, hora y tipo de vehiculo.",
+ "cambio": "Conteos de un dia del Tren Temuco-Pucon limitados a los cruces interurbanos y a los de medicion continua: 23 cruces. Rumbo de los ramales revisado contra el plano de la ficha de Vialidad de cada cruce.",
  "medido": {
   "planos_leidos": 1638,
-  "flechas_que_giran": [
+  "flechas_que_giran_contra_v15": [
    359,
    2974
   ],
@@ -16,13 +16,13 @@
    23,
    24
   ],
-  "conteos_tren_puntos": 77,
-  "conteos_tren_ramales": 257,
+  "conteos_tren_puntos": 23,
+  "conteos_tren_ramales": 75,
   "errores_consola": 0
  },
  "sha256_index_html": {
-  "local": "846b7f8a45d4298a457cfaeebf7cc755dc64e255dfb2b05c21f47d704df72f2c",
-  "lf_normalizado": "d2e94dabdbae8db9186cc674c40f584331632f1784a9286cc559576a62f328dc",
+  "local": "b371174b49ed10d94a68361adf7d0b18c47ea9405a4a2967bfb6e451346216ad",
+  "lf_normalizado": "2e3d2d1bd1e91c66d7c99b75c770b104edabea601948c85eb7ca5d120d98e398",
   "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
  }
 }

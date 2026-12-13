@@ -14,7 +14,7 @@ de las plazas de peaje.
 - **Perfil horario** en las estaciones con conteo (12 o 24 horas) y vista **Evolución** entre mediciones
 - **Peajes y concesiones:** 291 puntos con 447 sentidos, cada uno en su garita o pórtico, y los peajes fiscales con su flujo diario hasta octubre de 2026
 - **Por tipo de vehículo:** livianos, buses y camiones, en el mapa y en los gráficos. Donde la fuente junta buses y camiones, se muestran como un grupo aparte
-- **Conteos de un día:** 77 cruces del corredor Temuco–Pucón (estudio de SECTRA, 2025–2026), con lo contado en 6 a 16 horas por ramal, sentido y tipo de vehículo. No son promedios diarios y no se comparan con el TMDA
+- **Conteos de un día:** 23 cruces del corredor Temuco–Pucón, los interurbanos y los de medición continua (estudio de SECTRA, 2025–2026), con lo contado en 6 a 16 horas por ramal, sentido y tipo de vehículo. No son promedios diarios y no se comparan con el TMDA
 - **Una o varias regiones a la vez**, o todo Chile
 - Cuatro formas de ver el flujo (flechas, cintas, partículas y 3D); los gráficos se amplían y se descargan como imagen o datos
 
