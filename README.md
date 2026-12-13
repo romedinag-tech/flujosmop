@@ -12,7 +12,7 @@ de las plazas de peaje.
 - Dos lentes: **flujo por rama (sentido)** y **flujo por estación (total)**
 - Coropleta comunal por quintiles, zonificación con tendencia por año, y **212 plazas de peaje**
 - Mapa con base, satélite, vialidad y cuerpos de agua
-- **Capa de concesiones de Santiago:** 184 pórticos y plazas con flujo y perfil horario
+- **Capa de concesiones:** 219 puntos de cobro o pares de pórticos con flujo, 202 de ellos con perfil horario
 
 Lo que el visor **dibuja** usa la *coordenada vigente* y el *rol vigente*: la coordenada publicada venía
 desplazada en 54 estaciones, y el azimut de cada flecha se mide contra el eje del rol que la red vigente

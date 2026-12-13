@@ -1,41 +1,49 @@
 {
- "version": 11,
- "fecha": "2026-11-05",
+ "version": 11.1,
+ "fecha": "2026-12-12",
  "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "Corrige el flujo anual del punto PNCV en estaciones de una sola rama real: las filas de relleno de la capa se contaban como ramas y el valor salia dividido por 2. Sin datos nuevos ni cambios de ubicacion. Geojson sin cambio.",
+ "cambio": "Corrige los puntos de Vespucio Oriente: cada par de porticos entrada-salida se dibuja al centro entre ambos. Antes, 6 simbolos juntaban 17 pares que compartian coordenada y mostraban la suma de sus flujos, y 6 pares sin coordenada no aparecian. Sin cambios fuera de Vespucio Oriente. Geojson sin cambio.",
  "medido": {
-  "estacion_ano_corregidas": 210,
-  "estaciones": 205,
-  "por_ano": {
-   "2014": 80,
-   "2015": 122,
-   "2019": 3,
-   "2021": 3,
-   "2023": 1,
-   "2025": 1
-  },
-  "ultimo_ano_medido_afectado": {
-   "02-080 (2025)": [
-    971,
-    1942
+  "puntos_concesion": [
+   201,
+   219
+  ],
+  "puntos_vespucio_oriente": [
+   22,
+   40
+  ],
+  "flujo_diario_2026_corregido": {
+   "P101-P105": [
+    15517,
+    4386
    ],
-   "02-077 (2021)": [
-    611,
-    1222
+   "P107-P211": [
+    12443,
+    5660
    ],
-   "15-061 (2021)": [
-    3050,
-    6101
+   "P107-P210": [
+    7090,
+    2004
+   ],
+   "P104-P105": [
+    5216,
+    1379
+   ],
+   "P102-P103": [
+    4818,
+    184
+   ],
+   "P102-P108": [
+    2797,
+    1471
    ]
   },
-  "control_contra_conteo_24h": "49 estacion-ano corregidas con conteo de 24 h: razon a la suma de movimientos, mediana 0,494 antes y 0,987 despues",
-  "que_cambia": "solo DB.niveles.pncv.flujo, 210 valores, todos se duplican; ningun otro campo cambia",
-  "cifras_control": "identico a 00_docs/cifras_control_2026-11-03_georef_v10.json (exit 0); los bancos no cambian",
-  "verificacion_en_navegador": "HTTP, viewport por defecto: 476 marcadores con area > 0; grafico anual de 02-080 con 1.928, 1.888, 1.626 y 1.942; 02-047 con 1.435 en 2015; 02-052, de tres ramas, sin cambio; consola sin errores"
+  "control_contra_el_banco": "200 de 200 valores anuales de Vespucio Oriente iguales al banco; fuera de Vespucio Oriente, 0 valores distintos a la v11",
+  "verificacion_en_navegador": "HTTP, 1500x900: 219 puntos, 40 de Vespucio Oriente, 504 marcas con area > 0 en la vista; ficha P101-P105 con 4.386; consola sin errores"
  },
  "sha256_index_html": {
-  "local_crlf": "51f59b6aa5dac6efae22d875c0533528ece686fa09456104547a7f10bda556ca",
-  "lf_normalizado": "01915677aadb039c332886a400761961e2784196d3acd08c5cf0a532b0bd0020",
-  "nota": "git normaliza a LF al guardar el blob y Pages sirve el blob, asi que el sha256 del archivo servido NUNCA coincide con el del local en Windows (el local tiene 1144 CRLF). Se verifica comparando con los fines de linea normalizados."
+  "local_crlf": "5117f2735f22572021330198483e6317a9e0d8561bd940954b639dc49e371ebe",
+  "lf_normalizado": "9b32933ef0bb7eea85418f10546c221ac5e110dbca4eecf0569e1911b4616d92",
+  "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
  }
 }
