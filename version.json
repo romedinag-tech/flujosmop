@@ -1,20 +1,25 @@
 {
- "version": 14,
+ "version": 15,
  "fecha": "2026-12-13",
  "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "Las flechas se dibujan solo en el punto marcado y los graficos muestran cada ramal con el color de su flecha. Las estaciones renumeradas por Vialidad se unen en un solo punto (1.402 a 1.104). Flechas de los ramales corregidas segun su destino. Rediseno: titulo centrado, barra superior, mapa mas grande, un solo panel, graficos ampliables y descargables, version para telefono. Sin cambio en los valores anuales.",
+ "cambio": "Varias regiones a la vez y mapa a todo el ancho. Flujo por tipo de vehiculo (livianos, buses, camiones) en particulas, cintas, 3D y en los graficos. Interportuaria y Puente Industrial con flujo en el mapa. Evolucion limitada al area elegida, con indice anual, estacionalidad y los peajes y concesiones que mas cambian. Planillas oficiales de Vialidad y peajes fiscales hasta octubre de 2026. Flechas y cintas de ramales corregidas.",
  "medido": {
-  "estaciones": [
-   1402,
-   1104
+  "ramal_ano_nuevos": 25,
+  "ramal_ano_corregidos": 83,
+  "flechas_que_cambian_de_rumbo": [
+   440,
+   2974
   ],
-  "valores_anuales_de_ramal_v13_v14_distintos": 0,
+  "flechas_contra_su_destino_v14_v15": [
+   326,
+   233
+  ],
   "puntos_concesion": 291,
   "errores_consola": 0
  },
  "sha256_index_html": {
-  "local": "b52722892e3d24de5d90e0da524d3524000fa6f7c5e2448d6d2fb8ecbc05a38e",
-  "lf_normalizado": "282ca70fd29dd1beb328d5677d36c5ea6d41ee2ae2706eb6053c4edc0278c7a4",
+  "local": "f498312e6bb26f1e3163ef9716389b5422d31a40e9edf3f8b2178edbe45477ce",
+  "lf_normalizado": "37d1f7173412788566711f3cb8dcbe5b48ef49ee018e8079076d6de085209c96",
   "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
  }
 }

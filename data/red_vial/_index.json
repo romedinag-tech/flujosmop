@@ -3,96 +3,96 @@
   "cod": "15",
   "nombre": "Arica y Parinacota",
   "n_tramos": 254,
-  "kb": 153
+  "kb": 156
  },
  {
   "cod": "1",
   "nombre": "Tarapacá",
   "n_tramos": 324,
-  "kb": 181
+  "kb": 183
  },
  {
   "cod": "2",
   "nombre": "Antofagasta",
   "n_tramos": 423,
-  "kb": 237
+  "kb": 242
  },
  {
   "cod": "3",
   "nombre": "Atacama",
   "n_tramos": 834,
-  "kb": 453
+  "kb": 461
  },
  {
   "cod": "4",
   "nombre": "Coquimbo",
   "n_tramos": 839,
-  "kb": 449
+  "kb": 455
  },
  {
   "cod": "5",
   "nombre": "Valparaíso",
-  "n_tramos": 1652,
-  "kb": 585
+  "n_tramos": 1660,
+  "kb": 596
  },
  {
   "cod": "13",
   "nombre": "Metropolitana",
   "n_tramos": 1041,
-  "kb": 404
+  "kb": 422
  },
  {
   "cod": "6",
   "nombre": "O'Higgins",
   "n_tramos": 1689,
-  "kb": 616
+  "kb": 628
  },
  {
   "cod": "7",
   "nombre": "Maule",
   "n_tramos": 1646,
-  "kb": 724
+  "kb": 738
  },
  {
   "cod": "16",
   "nombre": "Ñuble",
   "n_tramos": 935,
-  "kb": 417
+  "kb": 425
  },
  {
   "cod": "8",
   "nombre": "Biobío",
-  "n_tramos": 1186,
-  "kb": 559
+  "n_tramos": 1189,
+  "kb": 574
  },
  {
   "cod": "9",
   "nombre": "La Araucanía",
   "n_tramos": 1994,
-  "kb": 847
+  "kb": 861
  },
  {
   "cod": "14",
   "nombre": "Los Ríos",
   "n_tramos": 932,
-  "kb": 422
+  "kb": 430
  },
  {
   "cod": "10",
   "nombre": "Los Lagos",
   "n_tramos": 1698,
-  "kb": 681
+  "kb": 694
  },
  {
   "cod": "11",
   "nombre": "Aysén",
   "n_tramos": 414,
-  "kb": 255
+  "kb": 260
  },
  {
   "cod": "12",
   "nombre": "Magallanes",
   "n_tramos": 273,
-  "kb": 170
+  "kb": 175
  }
 ]
