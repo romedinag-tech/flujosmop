@@ -8,13 +8,12 @@ de las plazas de peaje.
 
 ## Qué muestra
 
-- **Serie 2014–2025** de TMDA (Tránsito Medio Diario Anual) · 1.402 estaciones censales
-- **TMDA por arco** (cada rama de la estación, ambos sentidos). Ninguna cifra suma ramas: en un cruce cada vehículo pasa por dos arcos
-- Cada TMDA está revisado contra el conteo de su propia rama: 427 ramas-año llevan el valor corregido o completado, marcado con ◆ junto al publicado
-- **Perfil horario** por arco en las 1.400 estaciones con conteo (12 o 24 horas) y vista **Evolución** entre mediciones
-- Coropleta comunal por quintiles, zonificación con tendencia por año, y **212 plazas de peaje**
-- Mapa con base, satélite, vialidad y cuerpos de agua
-- **Capa de concesiones:** 304 puntos con flujo (los pórticos de un mismo lugar van en un solo arco; incluye 8 conteos puntuales de la Ruta del Loa), 217 de ellos con perfil horario
+- **Serie 2014–2025** de TMDA (Tránsito Medio Diario Anual) en **1.104 puntos censales**; las 298 estaciones que Vialidad renumeró van unidas a su número vigente
+- **Todo por sentido:** lo que sale y lo que llega por cada ramal. Vialidad publica el TMDA de los dos sentidos juntos; el reparto se estima con el conteo horario de cada movimiento
+- Cada TMDA está revisado contra el conteo de su propia rama: 427 ramas-año llevan el valor corregido o completado, marcado junto al publicado
+- **Perfil horario** en las estaciones con conteo (12 o 24 horas) y vista **Evolución** entre mediciones
+- **Peajes y concesiones:** 291 puntos con 447 sentidos, cada uno en su garita o pórtico, y los peajes fiscales con su flujo diario
+- Cuatro formas de ver el flujo (flechas, cintas, partículas y 3D); los gráficos se amplían y se descargan como imagen o datos
 
 Lo que el visor **dibuja** usa la *coordenada vigente* y el *rol vigente*: la coordenada publicada venía
 desplazada en 54 estaciones, y el azimut de cada flecha se mide contra el eje del rol que la red vigente
