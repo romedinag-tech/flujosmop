@@ -1,20 +1,20 @@
 {
- "version": 13,
+ "version": 14,
  "fecha": "2026-12-13",
  "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "Todo por sentido: cada peaje y portico en su garita, los censos repartidos segun el conteo de cada movimiento, graficos anual, mensual, diario y horario separados. Cintas, particulas y 3D usan tambien peajes y concesiones (la Ruta 5 tenia 0 km con flujo en Nuble). Peajes fiscales 2023 sin mayo, que viene en cero. Gabriela y Tocornal advierten el cambio de plaza a portico de marzo de 2026. Geojson regenerados.",
+ "cambio": "Las flechas se dibujan solo en el punto marcado y los graficos muestran cada ramal con el color de su flecha. Las estaciones renumeradas por Vialidad se unen en un solo punto (1.402 a 1.104). Flechas de los ramales corregidas segun su destino. Rediseno: titulo centrado, barra superior, mapa mas grande, un solo panel, graficos ampliables y descargables, version para telefono. Sin cambio en los valores anuales.",
  "medido": {
-  "puntos_concesion": 291,
-  "sentidos": 447,
-  "arcos_de_censo_con_los_dos_sentidos": [
-   3647,
-   3765
+  "estaciones": [
+   1402,
+   1104
   ],
-  "anos_punto_en_que_los_sentidos_no_suman_el_total": 0
+  "valores_anuales_de_ramal_v13_v14_distintos": 0,
+  "puntos_concesion": 291,
+  "errores_consola": 0
  },
  "sha256_index_html": {
-  "local": "a140f0cec103bfbae9173e751a762474caeeda773bfcd97180afe468f93f9bfc",
-  "lf_normalizado": "d7b02c3e34a8475ffda5013245cd6651217f6b94390e24acb4052b68bb3b7b2d",
+  "local": "b52722892e3d24de5d90e0da524d3524000fa6f7c5e2448d6d2fb8ecbc05a38e",
+  "lf_normalizado": "282ca70fd29dd1beb328d5677d36c5ea6d41ee2ae2706eb6053c4edc0278c7a4",
   "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
  }
 }
