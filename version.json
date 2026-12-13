@@ -1,28 +1,20 @@
 {
- "version": 12,
- "fecha": "2026-12-12",
+ "version": 13,
+ "fecha": "2026-12-13",
  "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "TMDA por arco en todo el visor: cada rama lleva sus dos sentidos y ninguna cifra suma ramas. Cada TMDA se revisa contra el conteo de su rama. Todas las estaciones con conteo tienen perfil horario por arco (56 no lo tenian). Las campanas que la fuente trae enteras en cero no entran al promedio. Las concesiones se agrupan por arco. Geojson regenerados.",
+ "cambio": "Todo por sentido: cada peaje y portico en su garita, los censos repartidos segun el conteo de cada movimiento, graficos anual, mensual, diario y horario separados. Cintas, particulas y 3D usan tambien peajes y concesiones (la Ruta 5 tenia 0 km con flujo en Nuble). Peajes fiscales 2023 sin mayo, que viene en cero. Gabriela y Tocornal advierten el cambio de plaza a portico de marzo de 2026. Geojson regenerados.",
  "medido": {
-  "ramas_ano": 13418,
-  "ramas_ano_con_tmda_corregido_o_completado": 427,
-  "estaciones_con_conteo_sin_perfil_por_arco": [
-   56,
-   0
+  "puntos_concesion": 291,
+  "sentidos": 447,
+  "arcos_de_censo_con_los_dos_sentidos": [
+   3647,
+   3765
   ],
-  "puntos_concesion": [
-   335,
-   304
-  ],
-  "concesiones_con_perfil_horario": [
-   248,
-   217
-  ],
-  "nota_concesiones": "bajan porque los pares de porticos se unen en un solo arco"
+  "anos_punto_en_que_los_sentidos_no_suman_el_total": 0
  },
  "sha256_index_html": {
-  "local": "0502b397be005f286ece9fa3111cda87f2eb723a72027552510f36930eb28f6d",
-  "lf_normalizado": "890fb211534d72e14470e75abdc9535fa87bc4e7720f075adc3acc93977a2f2a",
+  "local": "a140f0cec103bfbae9173e751a762474caeeda773bfcd97180afe468f93f9bfc",
+  "lf_normalizado": "d7b02c3e34a8475ffda5013245cd6651217f6b94390e24acb4052b68bb3b7b2d",
   "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
  }
 }
