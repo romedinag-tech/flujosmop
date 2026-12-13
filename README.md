@@ -10,9 +10,11 @@ de las plazas de peaje.
 
 - **Serie 2014–2025** de TMDA (Tránsito Medio Diario Anual) en **1.104 puntos censales**; las 298 estaciones que Vialidad renumeró van unidas a su número vigente
 - **Todo por sentido:** lo que sale y lo que llega por cada ramal. Vialidad publica el TMDA de los dos sentidos juntos; el reparto se estima con el conteo horario de cada movimiento
-- Cada TMDA está revisado contra el conteo de su propia rama: 427 ramas-año llevan el valor corregido o completado, marcado junto al publicado
+- Cada TMDA está revisado contra el conteo de su propia rama: 428 ramas-año llevan un valor corregido o completado (77 con la planilla oficial de Vialidad), marcado junto al publicado
 - **Perfil horario** en las estaciones con conteo (12 o 24 horas) y vista **Evolución** entre mediciones
-- **Peajes y concesiones:** 291 puntos con 447 sentidos, cada uno en su garita o pórtico, y los peajes fiscales con su flujo diario
+- **Peajes y concesiones:** 291 puntos con 447 sentidos, cada uno en su garita o pórtico, y los peajes fiscales con su flujo diario hasta octubre de 2026
+- **Por tipo de vehículo:** livianos, buses y camiones, en el mapa y en los gráficos. Donde la fuente junta buses y camiones, se muestran como un grupo aparte
+- **Una o varias regiones a la vez**, o todo Chile
 - Cuatro formas de ver el flujo (flechas, cintas, partículas y 3D); los gráficos se amplían y se descargan como imagen o datos
 
 Lo que el visor **dibuja** usa la *coordenada vigente* y el *rol vigente*: la coordenada publicada venía
@@ -28,7 +30,7 @@ tiene, tomando el leg de ese rol **más cercano** al punto. La versión publicad
   declara `Dirección de Vialidad, Ministerio de Obras Públicas` en su copyright (verificado 2026-10-02).
   Las coordenadas que el visor dibuja son de **estaciones de conteo**, no de personas.
 
-Visor autocontenido (un solo `index.html`). Las teselas del mapa requieren conexión a internet.
+El visor es `index.html`; la red vial por región y los tipos de vehículo se cargan desde `data/`. Las teselas del mapa requieren conexión a internet.
 
 ## Licencia
 
