@@ -1,16 +1,16 @@
 {
- "version": 22,
+ "version": 23,
  "fecha": "2026-12-14",
  "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "v22: versión oscura con mapa de fondo oscuro; cintas y partículas luminosas en la escala Aurora, de 9 tramos. El tema claro y los datos no cambian.",
+ "cambio": "v23: el tablero parte en Partículas; el clic en una plaza de peaje del catastro abre el detalle de su punto con flujo; las partículas ya no tapan los avisos; leyenda de tamaños y fondo del mapa corregidos.",
  "medido": {
-  "cambios_de_contenido_contra_v21": 0,
-  "tramos_escala_oscura": 9,
+  "plazas_enlazadas": 206,
+  "plazas_sin_flujo": 6,
   "controles_en_cero": 14
  },
  "sha256_index_html": {
-  "local": "d526874c8d42e825e26b1d2f751ac5d2c0f6591af532cf556ceb4355224316b3",
-  "lf_normalizado": "1dfda2e27a2b3018cd1f57dcbe0abaa12098fd9ec8c9ce954bf96294dc6ee33e",
+  "local": "6896d120e25275995dff643d6bce917607267233ab14e9e52fb3e048bad16389",
+  "lf_normalizado": "1a8f99610bd94eade0eb24990094939b406be4b32ced48aebcea7e09d6028980",
   "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
  }
 }
