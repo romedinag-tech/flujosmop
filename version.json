@@ -1,16 +1,15 @@
 {
- "version": 23,
+ "version": 24,
  "fecha": "2026-12-14",
  "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "v23: el tablero parte en Partículas; el clic en una plaza de peaje del catastro abre el detalle de su punto con flujo; las partículas ya no tapan los avisos; leyenda de tamaños y fondo del mapa corregidos.",
+ "cambio": "v24: abre en oscuro, en Partículas y con la zona de Valparaíso y la Metropolitana al Biobío; quien eligió el tema claro lo conserva.",
  "medido": {
-  "plazas_enlazadas": 206,
-  "plazas_sin_flujo": 6,
+  "regiones_de_partida": 6,
   "controles_en_cero": 14
  },
  "sha256_index_html": {
-  "local": "6896d120e25275995dff643d6bce917607267233ab14e9e52fb3e048bad16389",
-  "lf_normalizado": "1a8f99610bd94eade0eb24990094939b406be4b32ced48aebcea7e09d6028980",
+  "local": "14d2ff02d34f193806ab063e0e4ed2e32ee7483ade3eba71b66c330b488a9acc",
+  "lf_normalizado": "45a9683d98f537c72bed7c6df7ff2aa79dea3ffb36feb520b51a02d760d8243b",
   "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
  }
 }
