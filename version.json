@@ -1,28 +1,23 @@
 {
- "version": 17,
+ "version": 18,
  "fecha": "2026-12-13",
  "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "Conteos de un dia del Tren Temuco-Pucon limitados a los cruces interurbanos y a los de medicion continua: 23 cruces. Rumbo de los ramales revisado contra el plano de la ficha de Vialidad de cada cruce.",
+ "cambio": "El tablero pasa a llamarse Pulso Vial de Chile. Con «Sólo buses» o «Sólo camiones», los tramos donde la fuente no los separa (Puente Industrial, autopistas urbanas de Santiago) se dibujan con los dos sumados y en otro color; antes quedaban vacíos. Los datos no cambian.",
  "medido": {
-  "planos_leidos": 1638,
-  "flechas_que_giran_contra_v15": [
-   359,
-   2974
+  "flujos_distintos_de_v17": 0,
+  "puente_industrial_veh_dia_por_sentido": [
+   9118,
+   7636
   ],
-  "estaciones_con_giro": 209,
-  "ramales_sin_confirmar": 189,
-  "valores_anuales_distintos_de_v15": 0,
-  "muestra_al_azar_correctos": [
-   23,
-   24
+  "puente_industrial_buses_y_camiones_por_sentido": [
+   1239,
+   1142
   ],
-  "conteos_tren_puntos": 23,
-  "conteos_tren_ramales": 75,
   "errores_consola": 0
  },
  "sha256_index_html": {
-  "local": "b371174b49ed10d94a68361adf7d0b18c47ea9405a4a2967bfb6e451346216ad",
-  "lf_normalizado": "2e3d2d1bd1e91c66d7c99b75c770b104edabea601948c85eb7ca5d120d98e398",
+  "local": "a35b53dc176f513d409285e21230dc7976c0009c63408a951ee36365621deac6",
+  "lf_normalizado": "ed3c672497d43b0fcc09bd6af2ecb624a3f49bc4d3ecafcddd1bcfbf6d8c9a8f",
   "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
  }
 }
