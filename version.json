@@ -1,22 +1,20 @@
 {
- "version": 20,
+ "version": 21,
  "fecha": "2026-12-14",
  "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "Muestra los movimientos de cada cruce, las temporadas y el perfil horario de años anteriores en los censos; el día laboral, el sábado, el domingo y la tarifa en las concesiones. Además corrige lo que encontró una revisión independiente: períodos en que la fuente trae los pórticos con los nombres mezclados o con registro parcial, 9 valores anuales de ramales, la evolución por comuna (ahora con los mismos ramales) y el sentido de las cintas en 84 caminos. Los datos dudosos llevan un aviso en la ficha del punto.",
+ "cambio": "v21: Melipilla 2 sin el paso por la variante Melipilla; meses de los años incompletos; nombres de ramal cambiados entre censos; cintas con los dos pórticos que las miden; Ruta 24 al sur de Calama; rumbos.",
  "medido": {
-  "puntos_de_concesion": 298,
-  "sentidos_de_concesion": 461,
-  "estaciones_de_censo": 1104,
-  "puntos_del_tren": 23,
-  "ramales_ano_que_cambian": 9,
-  "puntos_de_concesion_con_algun_ano_que_cambia_mas_de_1_por_ciento": 41,
-  "estaciones_con_aviso": 110,
-  "controles_permanentes_con_hallazgos": 0,
-  "errores_consola": 0
+  "melipilla2_2023": {
+   "antes": 17025,
+   "ahora": 11755
+  },
+  "saltos_por_nombre": 19,
+  "estaciones": 12,
+  "controles_en_cero": 14
  },
  "sha256_index_html": {
-  "local": "e3ae225dabeb5a0dfa2204c0be05156a71d8bf7fe390b28a20f4ac1b4f144cde",
-  "lf_normalizado": "52bd6d4180ce65022a58fa625caf72221517f5726ca71cbc3ed7ba58ff393700",
+  "local": "e19eb729cbf6e4e9fdaa4c81bc3855dd44536673716c15269833711bc52fffff",
+  "lf_normalizado": "bde49058c1ca86760863a830dcbd30bc9e89c053df311fb832a117ab88593b0c",
   "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
  }
 }
