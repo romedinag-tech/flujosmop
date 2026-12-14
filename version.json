@@ -1,23 +1,20 @@
 {
- "version": 18,
+ "version": 19,
  "fecha": "2026-12-13",
  "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "El tablero pasa a llamarse Pulso Vial de Chile. Con «Sólo buses» o «Sólo camiones», los tramos donde la fuente no los separa (Puente Industrial, autopistas urbanas de Santiago) se dibujan con los dos sumados y en otro color; antes quedaban vacíos. Los datos no cambian.",
+ "cambio": "Corrige 18 errores detectados en una auditoría completa del tablero: plazas laterales y pórticos de la Ruta 78 separados, días sin registro fuera de los promedios, flechas de Ñuble y de otras diez estaciones, comuna de cada estación según su coordenada, La Araucanía 2016, sentidos con rótulo invertido y comparaciones de Evolución entre ramales distintos. Además une bien los ramales de ocho estaciones renumeradas. Donde la fuente no permite decidir, el tablero lo dice.",
  "medido": {
-  "flujos_distintos_de_v17": 0,
-  "puente_industrial_veh_dia_por_sentido": [
-   9118,
-   7636
-  ],
-  "puente_industrial_buses_y_camiones_por_sentido": [
-   1239,
-   1142
-  ],
+  "puntos_de_concesion": 299,
+  "estaciones_de_censo": 1104,
+  "puntos_del_tren": 23,
+  "estaciones_que_cambian_de_comuna": 110,
+  "puntos_de_concesion_con_algun_ano_que_cambia_mas_de_1_por_ciento": 65,
+  "controles_permanentes_con_hallazgos": 0,
   "errores_consola": 0
  },
  "sha256_index_html": {
-  "local": "a35b53dc176f513d409285e21230dc7976c0009c63408a951ee36365621deac6",
-  "lf_normalizado": "ed3c672497d43b0fcc09bd6af2ecb624a3f49bc4d3ecafcddd1bcfbf6d8c9a8f",
+  "local": "5ee8c1f42e0697599c0afe353a5cc32ed82a4b58947074b8314cc895f1eeae78",
+  "lf_normalizado": "62af5fa47645b0468d411a443dc2a3060ac5f0f47e162836f6230ab2291e4679",
   "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
  }
 }

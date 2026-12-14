@@ -27,7 +27,7 @@
   "cod": "4",
   "nombre": "Coquimbo",
   "n_tramos": 839,
-  "kb": 455
+  "kb": 453
  },
  {
   "cod": "5",
@@ -38,13 +38,13 @@
  {
   "cod": "13",
   "nombre": "Metropolitana",
-  "n_tramos": 1041,
-  "kb": 422
+  "n_tramos": 1045,
+  "kb": 424
  },
  {
   "cod": "6",
   "nombre": "O'Higgins",
-  "n_tramos": 1690,
+  "n_tramos": 1689,
   "kb": 627
  },
  {
@@ -63,12 +63,12 @@
   "cod": "8",
   "nombre": "Biobío",
   "n_tramos": 1189,
-  "kb": 574
+  "kb": 573
  },
  {
   "cod": "9",
   "nombre": "La Araucanía",
-  "n_tramos": 1993,
+  "n_tramos": 1992,
   "kb": 861
  },
  {
@@ -80,8 +80,8 @@
  {
   "cod": "10",
   "nombre": "Los Lagos",
-  "n_tramos": 1698,
-  "kb": 694
+  "n_tramos": 1697,
+  "kb": 693
  },
  {
   "cod": "11",
