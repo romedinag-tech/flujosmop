@@ -10,9 +10,11 @@ de las plazas de peaje.
 
 - **Serie 2014–2025** de TMDA (Tránsito Medio Diario Anual) en **1.104 puntos censales**; las 298 estaciones que Vialidad renumeró van unidas a su número vigente
 - **Todo por sentido:** lo que sale y lo que llega por cada ramal. Vialidad publica el TMDA de los dos sentidos juntos; el reparto se estima con el conteo horario de cada movimiento
-- Cada TMDA está revisado contra el conteo de su propia rama: 428 ramas-año llevan un valor corregido o completado (77 con la planilla oficial de Vialidad), marcado junto al publicado
-- **Perfil horario** en las estaciones con conteo (12 o 24 horas) y vista **Evolución** entre mediciones
-- **Peajes y concesiones:** 291 puntos con 447 sentidos, cada uno en su garita o pórtico, y los peajes fiscales con su flujo diario hasta octubre de 2026
+- Cada TMDA está revisado contra el conteo de su propia rama: 410 ramas-año llevan un valor corregido o completado (77 con la planilla oficial de Vialidad), marcado junto al publicado
+- **Perfil horario** en las estaciones con conteo (12 o 24 horas), por año y temporada, y vista **Evolución** entre mediciones
+- **Movimientos de cada cruce:** de qué ramal llegan los vehículos y a cuál siguen, por año, temporada y hora
+- **En concesiones, por tipo de día y por tarifa:** día laboral, sábado, domingo y festivo; tarifa normal, punta y saturación, donde la fuente las publica
+- **Peajes y concesiones:** 298 puntos con 461 sentidos, cada uno en su garita o pórtico, y los peajes fiscales con su flujo diario hasta octubre de 2026
 - **Por tipo de vehículo:** livianos, buses y camiones, en el mapa y en los gráficos. Donde la fuente junta buses y camiones, se muestran sumados y en otro color
 - **Conteos de un día:** 23 cruces del corredor Temuco–Pucón, los interurbanos y los de medición continua (estudio de SECTRA, 2025–2026), con lo contado en 6 a 16 horas por ramal, sentido y tipo de vehículo. No son promedios diarios y no se comparan con el TMDA
 - **Una o varias regiones a la vez**, o todo Chile
@@ -33,7 +35,7 @@ se revisa contra el plano de la ficha de Vialidad; lo que el plano no confirma l
   declara `Dirección de Vialidad, Ministerio de Obras Públicas` en su copyright (verificado 2026-10-02).
   Las coordenadas que el visor dibuja son de **estaciones de conteo**, no de personas.
 
-El visor es `index.html`; la red vial por región y los tipos de vehículo se cargan desde `data/`. Las teselas del mapa requieren conexión a internet.
+El visor es `index.html`; la red vial por región, los tipos de vehículo, los movimientos y el detalle por día y tarifa se cargan desde `data/`. Las teselas del mapa requieren conexión a internet.
 
 ## Licencia
 

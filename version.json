@@ -1,20 +1,22 @@
 {
- "version": 19,
- "fecha": "2026-12-13",
+ "version": 20,
+ "fecha": "2026-12-14",
  "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "Corrige 18 errores detectados en una auditoría completa del tablero: plazas laterales y pórticos de la Ruta 78 separados, días sin registro fuera de los promedios, flechas de Ñuble y de otras diez estaciones, comuna de cada estación según su coordenada, La Araucanía 2016, sentidos con rótulo invertido y comparaciones de Evolución entre ramales distintos. Además une bien los ramales de ocho estaciones renumeradas. Donde la fuente no permite decidir, el tablero lo dice.",
+ "cambio": "Muestra los movimientos de cada cruce, las temporadas y el perfil horario de años anteriores en los censos; el día laboral, el sábado, el domingo y la tarifa en las concesiones. Además corrige lo que encontró una revisión independiente: períodos en que la fuente trae los pórticos con los nombres mezclados o con registro parcial, 9 valores anuales de ramales, la evolución por comuna (ahora con los mismos ramales) y el sentido de las cintas en 84 caminos. Los datos dudosos llevan un aviso en la ficha del punto.",
  "medido": {
-  "puntos_de_concesion": 299,
+  "puntos_de_concesion": 298,
+  "sentidos_de_concesion": 461,
   "estaciones_de_censo": 1104,
   "puntos_del_tren": 23,
-  "estaciones_que_cambian_de_comuna": 110,
-  "puntos_de_concesion_con_algun_ano_que_cambia_mas_de_1_por_ciento": 65,
+  "ramales_ano_que_cambian": 9,
+  "puntos_de_concesion_con_algun_ano_que_cambia_mas_de_1_por_ciento": 41,
+  "estaciones_con_aviso": 110,
   "controles_permanentes_con_hallazgos": 0,
   "errores_consola": 0
  },
  "sha256_index_html": {
-  "local": "5ee8c1f42e0697599c0afe353a5cc32ed82a4b58947074b8314cc895f1eeae78",
-  "lf_normalizado": "62af5fa47645b0468d411a443dc2a3060ac5f0f47e162836f6230ab2291e4679",
+  "local": "e3ae225dabeb5a0dfa2204c0be05156a71d8bf7fe390b28a20f4ac1b4f144cde",
+  "lf_normalizado": "52bd6d4180ce65022a58fa625caf72221517f5726ca71cbc3ed7ba58ff393700",
   "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
  }
 }
