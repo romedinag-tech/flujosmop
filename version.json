@@ -1,15 +1,19 @@
 {
- "version": 24,
- "fecha": "2026-12-14",
+ "version": 25,
+ "fecha": "2026-12-15",
  "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "v24: abre en oscuro, en Partículas y con la zona de Valparaíso y la Metropolitana al Biobío; quien eligió el tema claro lo conserva.",
+ "cambio": "v25: Nueva Aldea (Itata) pasa a plaza lateral, como dice el catastro de Vialidad, y deja de pintar 41 km del troncal con 3.206 veh/día; el flujo de una ruta cambia en un enlace y no a mitad de camino (cortes a <= 300 m de un enlace: 36 -> 56 %).",
  "medido": {
-  "regiones_de_partida": 6,
+  "km_que_cambian_de_medicion": 1233,
+  "cortes_junto_a_enlace_pct": [
+   35.5,
+   55.8
+  ],
   "controles_en_cero": 14
  },
  "sha256_index_html": {
-  "local": "14d2ff02d34f193806ab063e0e4ed2e32ee7483ade3eba71b66c330b488a9acc",
-  "lf_normalizado": "45a9683d98f537c72bed7c6df7ff2aa79dea3ffb36feb520b51a02d760d8243b",
+  "local": "ed8f9bc161597ad96516a06b4962fa9c60770fac4690a9f68e2181494fe1a239",
+  "lf_normalizado": "774ae7581597ee2f63d1db9fb7c79f8e73c5fc2ebd1ac882117f29cc24d6fc44",
   "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
  }
 }
