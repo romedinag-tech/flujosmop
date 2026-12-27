@@ -1,17 +1,11 @@
 {
- "version": 26,
- "fecha": "2026-12-27",
- "sitio": "https://romedinag-tech.github.io/flujosmop/",
- "cambio": "v26: trazado de cada concesión como opción, apagado de partida (botón «Concesiones» o «Capas»): un color por contrato, punto blanco donde cambia, la Ruta 5 de norte a sur y la ficha de cada contrato con sus mediciones. Flujos y puntos de medición iguales a la v25.",
- "medido": {
-  "contratos_dibujados": 52,
-  "vigentes": 41,
-  "proyectados": 11,
-  "controles_en_cero": 14
- },
- "sha256_index_html": {
-  "local": "eae0c87782eb6bea47fed6ee0a4fd4d22117ab7b549227137ba91ee5cc64b375",
-  "lf_normalizado": "ec7a25d62f26e510a6e37109bc6e7f370bf78d2762ec5449a81b88f8078fbb66",
-  "nota": "git normaliza a LF y Pages sirve el blob: se compara con los fines de linea normalizados."
- }
+  "version": 27,
+  "fecha": "2026-12-27",
+  "sitio": "https://romedinag-tech.github.io/flujosmop/",
+  "cambio": "Ubicación corregida de las plazas Chillán Norte y Pilpilco; San José mide la Ruta 73, que ahora lleva flujo; el sentido ascendente de Melipilla 1 es salida viniendo de Santiago.",
+  "medido": "Flujos anuales, evolución y nivel de los 298 puntos de concesión iguales a la v26; 14 controles en cero; cambian 7 trozos de red (Ruta 73 y corte de la Ruta 160).",
+  "sha256_index_html": {
+    "local": "e5f28164e992dbef39f0b1154b6849f7db6e20aec3b86bfe817ddc6941b7b59e",
+    "lf_normalizado": "c1c32056e9da930e8bd4f0216d39d47603d7721c9adf5720e73a689a9dd499ba"
+  }
 }
