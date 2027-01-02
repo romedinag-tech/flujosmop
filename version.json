@@ -1,11 +1,11 @@
 {
-  "version": 27,
-  "fecha": "2026-12-27",
+  "version": 28,
+  "fecha": "2027-01-02",
   "sitio": "https://romedinag-tech.github.io/flujosmop/",
-  "cambio": "Ubicación corregida de las plazas Chillán Norte y Pilpilco; San José mide la Ruta 73, que ahora lleva flujo; el sentido ascendente de Melipilla 1 es salida viniendo de Santiago.",
-  "medido": "Flujos anuales, evolución y nivel de los 298 puntos de concesión iguales a la v26; 14 controles en cero; cambian 7 trozos de red (Ruta 73 y corte de la Ruta 160).",
+  "cambio": "Seis cruces de Vialidad tenían ramales apuntando hacia otro lado y quedan corregidos: 02-083, 03-080, 10-251, 11-068, 13-124 y 13-125.",
+  "medido": "Ningún flujo de los puntos cambia contra la v27; cambian las flechas de esos seis cruces y 13 trozos de camino junto a cuatro de ellos; 14 controles en cero.",
   "sha256_index_html": {
-    "local": "e5f28164e992dbef39f0b1154b6849f7db6e20aec3b86bfe817ddc6941b7b59e",
-    "lf_normalizado": "c1c32056e9da930e8bd4f0216d39d47603d7721c9adf5720e73a689a9dd499ba"
+    "local": "80fb05406ee47def34da2e384633bfc2a973b7c5d2acd6570cc07f0035225a50",
+    "lf_normalizado": "b19ebf8a38a33288537320df26e408a369f2ac8319e55977ec2c3a6975bb21a4"
   }
 }
